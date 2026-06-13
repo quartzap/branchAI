@@ -1,0 +1,72 @@
+# National Digital Bank — Product Catalog
+
+## Home Loans
+
+National Digital Bank offers home loans starting at 8.40% per annum (floating rate). Fixed rate options are available at 9.10% per annum for tenures up to 30 years.
+
+Eligibility: Salaried individuals aged 21-60 years with a minimum annual income of Rs 3,00,000. Self-employed individuals aged 21-65 with minimum annual turnover of Rs 10,00,000.
+
+Maximum loan amount: Up to Rs 5 crore or 80% of property value, whichever is lower. For properties above Rs 75 lakh, the LTV ratio is 75%.
+
+Processing fee: 0.50% of loan amount (minimum Rs 5,000, maximum Rs 25,000). Processing fee is waived for women borrowers during promotional periods.
+
+Documents required: PAN card, Aadhaar card, last 6 months bank statements, last 3 years ITR, salary slips (for salaried), property documents, and 2 passport-size photographs.
+
+Pre-payment charges: No pre-payment penalty on floating rate loans. Fixed rate loans carry a 2% pre-payment penalty if closed within 3 years.
+
+EMI calculation example: For a Rs 50,00,000 loan at 8.40% for 20 years, the EMI would be approximately Rs 42,800 per month.
+
+## Personal Loans
+
+Instant personal loans from Rs 50,000 to Rs 25,00,000. Interest rates start at 10.49% per annum based on credit score and income.
+
+For customers with CIBIL score above 750, preferential rates of 10.49%-12.99% apply. For scores between 700-749, rates range from 13.00%-15.99%. Below 700, rates start at 16.00%.
+
+Tenure: 12 months to 60 months. No collateral required.
+
+Processing fee: 1.5% of loan amount plus GST. Disbursement within 24 hours for pre-approved customers.
+
+## Fixed Deposits
+
+Interest rates for general public:
+- 7 days to 45 days: 4.50%
+- 46 days to 179 days: 5.75%
+- 180 days to 364 days: 6.50%
+- 1 year to 2 years: 7.10%
+- 2 years to 3 years: 7.25%
+- 3 years to 5 years: 7.00%
+- 5 years to 10 years: 6.75%
+
+Senior citizens get an additional 0.50% on all tenures. Tax-saving FD (5-year lock-in) is available under Section 80C with a maximum of Rs 1,50,000 per financial year.
+
+Premature withdrawal penalty: 1% on the applicable rate for the period the deposit has been held.
+
+## Savings Account
+
+Regular Savings Account: Minimum balance Rs 10,000 (urban), Rs 5,000 (semi-urban), Rs 2,500 (rural). Interest rate: 3.50% per annum on daily balance.
+
+Zero Balance Savings Account: Available for Jan Dhan scheme. No minimum balance. Interest rate: 3.00% per annum.
+
+Premium Savings Account: Minimum balance Rs 1,00,000. Interest rate: 4.00% per annum. Free unlimited ATM transactions, free demand drafts, complimentary locker (small size).
+
+## Credit Cards
+
+National Digital Gold Card: Annual fee Rs 1,000 (waived on annual spending above Rs 2,00,000). Reward points: 2 per Rs 100 spent. Fuel surcharge waiver up to Rs 500/month.
+
+National Digital Platinum Card: Annual fee Rs 3,000. Reward points: 5 per Rs 100 spent. Complimentary airport lounge access (4 per quarter). Travel insurance up to Rs 25,00,000.
+
+National Digital Business Card: Annual fee Rs 5,000. Reward points: 3 per Rs 100. Higher credit limits. Expense management tools. GST input claim assistance.
+
+## Demat and Trading
+
+Trading account: Zero brokerage on delivery trades. Rs 20 flat per executed order for intraday and F&O.
+
+Demat account: Annual maintenance charge Rs 300 (first year free). Holding statement available digitally.
+
+## Locker Facility
+
+Small locker: Rs 2,000 per annum (free for Premium Savings customers).
+Medium locker: Rs 4,000 per annum.
+Large locker: Rs 8,000 per annum.
+
+Security deposit: 3 years' rent as refundable FD. Availability subject to branch.

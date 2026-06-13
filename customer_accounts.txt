@@ -1,0 +1,82 @@
+# Customer Account Details — Rajesh Kumar Sharma
+
+## Savings Account
+Account Number: 10234567890
+Branch: Banjara Hills, Hyderabad
+Account Type: Premium Savings
+Current Balance: Rs 2,45,678.50
+Minimum Balance Required: Rs 1,00,000
+Interest Rate: 4.00% per annum
+Last 5 Transactions:
+- 10 Jun 2026: Debit Rs 15,000 — UPI Transfer to Priya Sharma
+- 07 Jun 2026: Credit Rs 85,000 — Salary from TechVision Pvt Ltd
+- 01 Jun 2026: Debit Rs 28,500 — Home Loan EMI Auto-debit
+- 28 May 2026: Debit Rs 3,200 — ATM Withdrawal, GVK One Mall
+- 25 May 2026: Credit Rs 12,500 — NEFT from Mohan Lal Sharma
+
+## Home Loan
+Loan Account Number: HL-2023-4567
+Loan Type: Home Loan — Floating Rate
+Original Loan Amount: Rs 45,00,000
+Disbursement Date: 15 March 2023
+Outstanding Principal: Rs 32,45,000
+Interest Rate: 8.40% per annum (floating, linked to RLLR)
+EMI Amount: Rs 28,500
+EMI Due Date: 5th of every month
+Next EMI Date: 5 July 2026
+Tenure: 20 years (remaining: 16 years 9 months)
+Property: Flat No. 402, Sunshine Apartments, Banjara Hills, Hyderabad
+Co-applicant: Priya Sharma (spouse)
+Insurance: Home loan protection plan active, premium Rs 12,000/year
+
+Prepayment Policy: No prepayment penalty on floating rate loans. Minimum prepayment amount is Rs 1,00,000. Prepayment can be done online through internet banking or at the branch. Part-prepayment reduces tenure by default; customer can opt to reduce EMI instead by submitting a written request.
+
+EMI Schedule (Next 6 months):
+- Jul 2026: EMI Rs 28,500 (Principal: Rs 5,800, Interest: Rs 22,700)
+- Aug 2026: EMI Rs 28,500 (Principal: Rs 5,840, Interest: Rs 22,660)
+- Sep 2026: EMI Rs 28,500 (Principal: Rs 5,880, Interest: Rs 22,620)
+- Oct 2026: EMI Rs 28,500 (Principal: Rs 5,920, Interest: Rs 22,580)
+- Nov 2026: EMI Rs 28,500 (Principal: Rs 5,960, Interest: Rs 22,540)
+- Dec 2026: EMI Rs 28,500 (Principal: Rs 6,000, Interest: Rs 22,500)
+
+## Fixed Deposit
+FD Number: FD-2024-8901
+Principal Amount: Rs 5,00,000
+Date of Deposit: 15 March 2024
+Interest Rate: 7.10% per annum
+Maturity Date: 15 March 2027
+Maturity Value: Rs 6,15,232 (approximate)
+Interest Payout: Cumulative (at maturity)
+Nomination: Priya Sharma
+Auto-renewal: Enabled for same tenure at prevailing rate
+
+## Credit Card
+Card Number: XXXX-XXXX-XXXX-4521
+Card Type: National Digital Platinum Card
+Credit Limit: Rs 3,00,000
+Available Limit: Rs 2,15,400
+Current Outstanding: Rs 84,600
+Minimum Due: Rs 8,460
+Payment Due Date: 20th of every month
+Reward Points Balance: 12,450 points
+Annual Fee: Rs 3,000 (waived this year)
+Benefits: 4 complimentary airport lounge visits per quarter, 5 reward points per Rs 100
+
+## Demat Account
+Demat Account Number: DM-2024-6789
+Holdings Value: Rs 8,45,000 (approximate, as of last market close)
+Holdings:
+- Reliance Industries: 50 shares @ Rs 2,890
+- HDFC Bank: 100 shares @ Rs 1,645
+- TCS: 30 shares @ Rs 3,820
+Annual Maintenance Charge: Rs 300 (due October 2026)
+
+## Locker
+Locker Number: LK-BH-0042
+Locker Size: Medium
+Annual Rent: Rs 4,000
+Rent Due: 1 April 2027
+Security Deposit: Rs 12,000 (refundable FD)
+Access Log:
+- Last accessed: 22 May 2026
+- Previous: 14 February 2026

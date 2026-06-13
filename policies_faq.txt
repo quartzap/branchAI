@@ -1,0 +1,63 @@
+# National Digital Bank — Policies and Frequently Asked Questions
+
+## KYC Policy
+
+All customers must complete KYC (Know Your Customer) verification before availing any banking services. Accepted ID proofs: Aadhaar card, PAN card, Passport, Voter ID, Driving License.
+
+Re-KYC is required every 2 years for high-risk customers and every 10 years for low-risk customers as per RBI guidelines.
+
+Video KYC is available for new account opening. Customers can complete V-KYC through the mobile app between 9 AM and 7 PM on working days.
+
+## Account Opening
+
+New savings accounts can be opened in-branch with minimum two ID proofs and one address proof. PAN card is mandatory for all accounts.
+
+Minor accounts can be opened by parents or guardians. The minor will need to convert the account upon turning 18 years old.
+
+NRI accounts (NRE/NRO) require a valid passport and visa/OCI/PIO card. NRE account repatriation is fully allowed; NRO allows up to USD 1 million per year.
+
+## Fund Transfer Limits
+
+NEFT: No minimum or maximum limit. Available 24x7 including holidays. Settlement in batches.
+
+RTGS: Minimum Rs 2,00,000. No upper limit. Real-time settlement. Available 24x7.
+
+IMPS: Up to Rs 5,00,000 per transaction. Instant settlement 24x7.
+
+UPI: Up to Rs 1,00,000 per transaction (Rs 2,00,000 for verified merchants). UPI Lite allows offline payments up to Rs 500 per transaction.
+
+## Grievance Redressal
+
+Step 1: Contact the branch manager or call customer care at 1800-123-4567 (toll free).
+Step 2: If not resolved within 30 days, escalate to the Regional Grievance Office via email at grievance@nationaldigitalbank.in.
+Step 3: If still unresolved after 30 days from escalation, file a complaint with the RBI Banking Ombudsman at https://cms.rbi.org.in.
+
+## Fee Waiver Policy
+
+Processing fees can be waived by the Branch Manager for loans above Rs 25,00,000 subject to the customer maintaining a relationship value (deposits + investments) of Rs 10,00,000 or more.
+
+Senior citizen customers (age 60+) are eligible for fee waivers on demand drafts up to Rs 50,000 per month and free cheque book (25 leaves per quarter).
+
+Women borrowers receive a 0.05% concession on home loan interest rates and processing fee waiver during Women's Day promotional period (1 March to 31 March).
+
+## Digital Banking
+
+Mobile banking app is available on Android and iOS. Features include fund transfers, bill payments, FD booking, loan EMI payments, and account statements.
+
+Internet banking requires one-time registration at the branch. Transaction limits can be enhanced online up to Rs 10,00,000 for NEFT/RTGS.
+
+Cheque book request can be placed via mobile app, internet banking, or missed call to 9876-543-210. Delivery within 7 working days.
+
+## Branch Timings
+
+Urban branches: Monday to Friday 10:00 AM to 4:00 PM, Saturday 10:00 AM to 1:00 PM.
+Rural branches: Monday to Friday 10:00 AM to 3:00 PM, Saturday 10:00 AM to 12:00 PM.
+Currency chest branches: Extended hours till 5:00 PM on weekdays.
+
+All branches are closed on Sundays, 2nd and 4th Saturdays, and gazetted holidays.
+
+## Nomination Facility
+
+Nomination can be registered for savings accounts, fixed deposits, recurring deposits, and locker facility. Maximum one nominee per account.
+
+Nomination form (DA-1) is available at all branches and can also be submitted digitally via internet banking. Changes to nomination require in-person verification.
