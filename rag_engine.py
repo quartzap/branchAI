@@ -5,7 +5,7 @@ Uses Ollama embeddings for vector search over banking documents.
 No external APIs, no cloud — everything runs locally.
 
 Usage:
-    rag = RAGEngine(docs_dir="docs/", model="gemma3:4b-it-qat")
+    rag = RAGEngine(docs_dir="docs/", model="gemma4:e4b")
     rag.index()
     results = rag.query("What is the home loan interest rate?", top_k=3)
 """
