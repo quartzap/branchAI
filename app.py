@@ -33,7 +33,7 @@ from pathlib import Path
 from rag_engine import RAGEngine
 
 # ─── Configuration ─────────────────────────────────────────────
-DEFAULT_MODEL = "gemma4:e4b-it-qat"
+DEFAULT_MODEL = "gemma4:e4b"
 BANK_NAME = "National Digital Bank"
 OLLAMA_BASE = "http://localhost:11434"
 
@@ -356,7 +356,7 @@ def build_ui(engine):
             c400="#5B7AD6", c500="#1B3A6B", c600="#162F56", c700="#102340",
             c800="#0B182B", c900="#050C15", c950="#030711"),
         secondary_hue="slate", neutral_hue="slate",
-        font=("Inter", "system-ui", "sans-serif"))
+        font=[gr.themes.GoogleFont("Inter"), "system-ui", "sans-serif"])
 
     CSS = """
     .hdr{background:linear-gradient(135deg,#1B3A6B,#0B182B);color:#fff;padding:20px 28px;border-radius:12px;margin-bottom:12px}
@@ -370,7 +370,7 @@ def build_ui(engine):
 
     def init(): s = Session(); s.reset(); return s
 
-    with gr.Blocks(theme=THEME, css=CSS, title="BranchAI v3") as app:
+    with gr.Blocks(title="BranchAI v3") as app:
         ss = gr.State(init)
 
         rag_st = engine.rag.status()
@@ -384,7 +384,7 @@ def build_ui(engine):
         with gr.Row():
             # ═══ LEFT: Chat + Voice ═══
             with gr.Column(scale=6):
-                chat = gr.Chatbot(label="Conversation", height=480, type="messages", show_copy_button=True)
+                chat = gr.Chatbot(label="Conversation", height=480)
 
                 with gr.Row():
                     msg = gr.Textbox(placeholder="Type your message…", show_label=False, scale=6, container=False)
@@ -513,7 +513,7 @@ def build_ui(engine):
 
         app.load(on_start, [ss], [chat, ss, status, perf, summary, scan_result, cam])
 
-    return app
+    return app, THEME, CSS
 
 
 # ─── Main ──────────────────────────────────────────────────────
@@ -536,5 +536,6 @@ if __name__ == "__main__":
     print(f"{'='*60}\n")
 
     engine = BranchAI(model=a.model, docs_dir=a.docs_dir)
-    ui = build_ui(engine)
-    ui.launch(server_port=a.port, share=a.share, server_name="0.0.0.0")
+    ui, theme, css = build_ui(engine)
+    ui.launch(server_port=a.port, share=a.share, server_name="127.0.0.1",
+              theme=theme, css=css)
